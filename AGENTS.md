@@ -11,7 +11,7 @@ Personal homepage for **albo.ar** — a minimalist, text-based single-page site.
 ├── index.html   # Main page - single file with inline CSS
 ├── CNAME        # GitHub Pages custom domain config (albo.ar)
 ├── LICENSE      # Project license
-└── README.md    # Human-readable project description
+└── README.md    # GitHub profile README - mirrors index.html content
 ```
 
 ## Technology Stack
@@ -39,10 +39,20 @@ Personal homepage for **albo.ar** — a minimalist, text-based single-page site.
 The page is organized in sections:
 
 1. **Header** (`<h1>`) - Name with emoji
-2. **Acerca de mí** - Personal bio, blog link, config/dotfiles
-3. **Proyectos** - Work, side projects, tools
-4. **Redes** - Social links
-5. **Libros** - Book recommendations
+2. **Acerca de mí** - Personal bio
+3. **En que estoy ahora** - Work, mentorías, subdomains, framework, blog, Blouse
+4. **Otros** - Social links, config, skills, site note
+5. **Proyectos archivados** - Past projects
+6. **Libros que te recomiendo** - Book recommendations
+
+## README.md
+
+`README.md` is rendered as the GitHub profile at [github.com/4lb0](https://github.com/4lb0), not as a project documentation README.
+
+- Keep its content in sync with `index.html`: same sections, items, links, and wording.
+- Do not add installation, usage, deployment, license, or other project-documentation sections.
+- If a link or item changes on `index.html`, update `README.md` in the same change.
+- Preserve the informal tone and Argentinian Spanish (voseo).
 
 ## Adding/Modifying Content
 
@@ -60,14 +70,14 @@ The page is organized in sections:
 | Email | albo@pragmore.com |
 | Config/dotfiles | github.com/4lb0/config |
 | Work | pausaco.com |
-| Freelance | pragmore.com |
-| Domains | domains.pragmore.com |
 | Framework | bialet.dev |
-| CSS lib | pragmore.com/blouse.css |
+| CSS lib | blouse.dev.ar |
 | Mentor | mentor.dev.ar |
 | PM Skill | loro.dev.ar |
 | Subdomains | home.dev.ar |
 | Podcast | youtube.com/@NoParamosDeHablar |
+| Clock | time.albo.ar |
+| Skills | github.com/4lb0/skills |
 
 ## Deployment
 

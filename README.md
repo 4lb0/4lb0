@@ -1,8 +1,4 @@
-# albo.ar
-
-Sitio personal de Albo: una página estática en HTML y CSS, sin JavaScript ni paso de build, publicada en [albo.ar](https://albo.ar).
-
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+# [👨‍💻 Albo](https://albo.ar)
 
 ## Acerca de mí
 
@@ -44,42 +40,3 @@ Sitio personal de Albo: una página estática en HTML y CSS, sin JavaScript ni p
 - The Lean Startup, de Eric Ries.
 - La saga Fundación, de Isaac Asimov.
 - Cualquier cosa que haya escrito Fontanarrosa y Quino.
-
-## Requisitos previos
-
-- [Git](https://git-scm.com/) para clonar el repositorio.
-- Un navegador web moderno.
-- [Python 3](https://www.python.org/) (opcional, para levantar un servidor local).
-
-## Instalación
-
-```bash
-git clone https://github.com/4lb0/4lb0.git
-cd 4lb0
-```
-
-No hay dependencias ni build que instalar.
-
-## Uso rápido
-
-Levantá el sitio como archivos estáticos:
-
-```bash
-python3 -m http.server 8000
-```
-
-Luego abrí `http://localhost:8000` en el navegador.
-
-Salida esperada:
-
-```text
-Serving HTTP on ... port 8000 ...
-```
-
-## Deployment
-
-GitHub Pages publica el sitio desde la rama `main` usando el dominio configurado en [CNAME](CNAME).
-
-## Licencia
-
-MIT — ver [LICENSE](LICENSE).
