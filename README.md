@@ -4,7 +4,8 @@
 ![Hijos 3](https://img.shields.io/badge/hijos-3-orange?style=flat-square)
 ![Esposas 1](https://img.shields.io/badge/esposas-1-red?style=flat-square)
 ![Socio de All Boys](https://img.shields.io/badge/socio-All%20Boys-black?style=flat-square)
-![Esta web no es fea: passing](https://img.shields.io/badge/esta%20web%20no%20es%20fea-passing-brightgreen?style=flat-square)
+![Vida: passing](https://img.shields.io/badge/vida-passing-brightgreen?style=flat-square)
+![Humor: failing](https://img.shields.io/badge/humor-failing-red?style=flat-square)
 
 ## Acerca de mí
 
