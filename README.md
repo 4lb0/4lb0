@@ -1,9 +1,10 @@
 # [👨‍💻 Albo](https://albo.ar)
 
-![Experiencia +20 años](https://img.shields.io/badge/experiencia-%2B20%20a%C3%B1os-blue?style=flat-square)
+![Experiencia +20](https://img.shields.io/badge/experiencia-%2B20-blue?style=flat-square)
 ![Hijos 3](https://img.shields.io/badge/hijos-3-orange?style=flat-square)
 ![Esposas 1](https://img.shields.io/badge/esposas-1-red?style=flat-square)
 ![Socio de All Boys](https://img.shields.io/badge/socio-All%20Boys-black?style=flat-square)
+![Esta web no es fea: passing](https://img.shields.io/badge/esta%20web%20no%20es%20fea-passing-brightgreen?style=flat-square)
 
 ## Acerca de mí
 
