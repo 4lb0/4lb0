@@ -50,7 +50,7 @@ The page is organized in sections:
 `README.md` is rendered as the GitHub profile at [github.com/4lb0](https://github.com/4lb0), not as a project documentation README.
 
 - Keep its content in sync with `index.html`: same sections, items, links, and wording.
-- Profile badges under the `h1` are allowed if they reflect facts from the page (e.g. experiencia, hijos, esposa, socio de All Boys).
+- Profile badges under the `h1` are allowed if they reflect facts from the page (e.g. experiencia, hijos, esposas, socio de All Boys).
 - Do not add installation, usage, deployment, license, or other project-documentation sections.
 - If a link or item changes on `index.html`, update `README.md` in the same change.
 - Preserve the informal tone and Argentinian Spanish (voseo).

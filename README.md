@@ -2,8 +2,8 @@
 
 ![Experiencia +20 años](https://img.shields.io/badge/experiencia-%2B20%20a%C3%B1os-blue?style=flat-square)
 ![Hijos 3](https://img.shields.io/badge/hijos-3-orange?style=flat-square)
-![Esposa 1](https://img.shields.io/badge/esposa-1-pink?style=flat-square)
-![Socio de All Boys](https://img.shields.io/badge/socio-All%20Boys-white?style=flat-square&labelColor=red)
+![Esposas 1](https://img.shields.io/badge/esposas-1-red?style=flat-square)
+![Socio de All Boys](https://img.shields.io/badge/socio-All%20Boys-black?style=flat-square)
 
 ## Acerca de mí
 
