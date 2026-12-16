@@ -1,11 +1,11 @@
 # [👨‍💻 Albo](https://albo.ar)
 
-![Experiencia +20](https://img.shields.io/badge/experiencia-%2B20-blue?style=flat-square)
-![Hijos 3](https://img.shields.io/badge/hijos-3-orange?style=flat-square)
-![Esposas 1](https://img.shields.io/badge/esposas-1-red?style=flat-square)
-![Socio de All Boys](https://img.shields.io/badge/socio-All%20Boys-black?style=flat-square)
-![Vida: passing](https://img.shields.io/badge/vida-passing-brightgreen?style=flat-square)
-![Humor: failing](https://img.shields.io/badge/humor-failing-red?style=flat-square)
+![Experiencia +20](https://img.shields.io/badge/experiencia-%2B20-blue)
+![Hijos 3](https://img.shields.io/badge/hijos-3-orange)
+![Esposas 1](https://img.shields.io/badge/esposas-1-red)
+![Socio de All Boys](https://img.shields.io/badge/socio-All%20Boys-white)
+![Vida: passing](https://img.shields.io/badge/vida-passing-brightgreen)
+![Humor: failing](https://img.shields.io/badge/humor-failing-red)
 
 ## Acerca de mí
 
